@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PsyCRM — Политика конфиденциальности / Privacy Policy</title>
+  <style>
+    :root {
+      --cream: #FBF5EA;
+      --cream-deep: #F3EAD8;
+      --sage: #7C8B6F;
+      --sage-deep: #5F6E54;
+      --terracotta: #C57B57;
+      --ink: #3A332A;
+      --muted: #8C7E68;
+      --border: #E4D8C2;
+      --radius: 18px;
+      --maxw: 720px;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(120% 90% at 80% -10%, rgba(124,139,111,0.10), transparent 60%),
+        linear-gradient(180deg, var(--cream) 0%, var(--cream) 55%, var(--cream-deep) 100%);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.62;
+      min-height: 100vh;
+    }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 56px 24px 96px; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px; font-weight: 600; color: var(--sage-deep);
+      letter-spacing: 0.2px; margin-bottom: 8px;
+    }
+    .brand .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--terracotta); display: inline-block; }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 600; font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.15; margin: 6px 0 6px;
+    }
+    .updated { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    .toggle { display: inline-flex; background: rgba(255,255,255,0.6); border: 1px solid var(--border); border-radius: 999px; padding: 4px; gap: 4px; margin-bottom: 36px; }
+    .toggle button {
+      border: 0; background: transparent; cursor: pointer;
+      font: inherit; font-size: 14px; font-weight: 600; color: var(--muted);
+      padding: 8px 18px; border-radius: 999px; transition: all .18s ease;
+    }
+    .toggle button.active { background: var(--sage); color: #fff; }
+    section.lang { display: none; }
+    section.lang.active { display: block; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 600; font-size: 21px; margin: 38px 0 10px; color: var(--sage-deep);
+    }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 20px; }
+    li { margin-bottom: 7px; }
+    a { color: var(--sage-deep); text-decoration: underline; text-underline-offset: 2px; }
+    .card {
+      background: rgba(255,255,255,0.55); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 22px 24px; margin: 18px 0;
+    }
+    .card strong { color: var(--ink); }
+    footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span> PsyCRM</div>
+    <h1>Политика конфиденциальности<br />Privacy Policy</h1>
+    <p class="updated">Последнее обновление / Last updated: 23 June 2026</p>
+
+    <div class="toggle" role="tablist">
+      <button id="btn-ru" class="active" onclick="setLang('ru')">Русский</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- ===================== RU ===================== -->
+    <section id="ru" class="lang active">
+      <div class="card">
+        <p><strong>Коротко:</strong> PsyCRM — приложение для частной практики психолога. Ваши данные и данные ваших клиентов хранятся на вашем устройстве и в вашем личном iCloud. Мы не собираем, не передаём и не продаём ваши данные. Аналитики и трекинга нет.</p>
+      </div>
+
+      <h2>1. Кто мы</h2>
+      <p>PsyCRM («Приложение») — программное обеспечение для ведения частной психологической практики. Эта политика описывает, как Приложение обращается с данными.</p>
+
+      <h2>2. Какие данные обрабатываются</h2>
+      <p>Вы можете вносить в Приложение информацию, включая:</p>
+      <ul>
+        <li>данные клиентов (имя, контакты, запрос на терапию, заметки);</li>
+        <li>записи о сессиях, заметки и комментарии;</li>
+        <li>оценки динамики по сферам жизни;</li>
+        <li>финансовые записи (платежи, пакеты, доход);</li>
+        <li>данные вашего профиля специалиста.</li>
+      </ul>
+      <p>Эти сведения могут относиться к чувствительным категориям (данные о здоровье). Вы вносите их добровольно и отвечаете за наличие правовых оснований на их обработку в отношении ваших клиентов.</p>
+
+      <h2>3. Где хранятся данные</h2>
+      <p>Все данные хранятся <strong>локально на вашем устройстве</strong>. Если на устройстве включён iCloud, данные могут синхронизироваться через <strong>ваш личный приватный контейнер iCloud (CloudKit)</strong> между вашими устройствами. Доступ к этим данным имеете только вы; разработчик к ним доступа не имеет.</p>
+
+      <h2>4. Микрофон и голосовой ввод</h2>
+      <p>Для надиктовки заметок Приложение использует микрофон. Распознавание речи выполняется <strong>полностью на устройстве</strong>. Аудиозаписи и расшифровки не отправляются на серверы разработчика или третьим лицам. Для распознавания может однократно загружаться офлайн-модель речи.</p>
+
+      <h2>5. Передача третьим лицам</h2>
+      <p>Мы <strong>не передаём</strong> ваши данные третьим лицам. Синхронизация iCloud осуществляется инфраструктурой Apple в рамках вашей учётной записи и регулируется <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">политикой конфиденциальности Apple</a>.</p>
+
+      <h2>6. Аналитика и трекинг</h2>
+      <p>Приложение <strong>не использует</strong> рекламные идентификаторы, сторонние аналитические SDK или трекинг между приложениями.</p>
+
+      <h2>7. Хранение и удаление</h2>
+      <p>Данные хранятся до тех пор, пока вы их не удалите. Вы можете удалить отдельные записи или удалить Приложение целиком — это удалит локальные данные. Данные в iCloud управляются через настройки вашей учётной записи Apple.</p>
+
+      <h2>8. Безопасность</h2>
+      <p>Приложение использует защиту данных устройства и может требовать аутентификацию (Face ID / Touch ID) для доступа. Рекомендуем включить код-пароль и биометрию на устройстве.</p>
+
+      <h2>9. Дети</h2>
+      <p>Приложение предназначено для специалистов и не ориентировано на детей младше 16 лет как пользователей.</p>
+
+      <h2>10. Изменения</h2>
+      <p>Мы можем обновлять эту политику. Актуальная версия всегда доступна по этому адресу с указанием даты обновления.</p>
+
+      <h2>11. Контакты</h2>
+      <p>По вопросам конфиденциальности: <a href="mailto:lobashkinp@gmail.com">lobashkinp@gmail.com</a></p>
+    </section>
+
+    <!-- ===================== EN ===================== -->
+    <section id="en" class="lang">
+      <div class="card">
+        <p><strong>In short:</strong> PsyCRM is an app for a psychologist's private practice. Your data and your clients' data are stored on your device and in your personal iCloud. We do not collect, share, or sell your data. There is no analytics or tracking.</p>
+      </div>
+
+      <h2>1. Who we are</h2>
+      <p>PsyCRM (the "App") is software for managing a private psychological practice. This policy explains how the App handles data.</p>
+
+      <h2>2. What data is processed</h2>
+      <p>You may enter information into the App, including:</p>
+      <ul>
+        <li>client data (name, contacts, therapy request, notes);</li>
+        <li>session records, notes, and comments;</li>
+        <li>life-sphere dynamics scores;</li>
+        <li>financial records (payments, packages, income);</li>
+        <li>your professional profile data.</li>
+      </ul>
+      <p>This information may include sensitive categories (health data). You enter it voluntarily and are responsible for having a lawful basis to process your clients' data.</p>
+
+      <h2>3. Where data is stored</h2>
+      <p>All data is stored <strong>locally on your device</strong>. If iCloud is enabled, data may sync through <strong>your personal private iCloud container (CloudKit)</strong> across your devices. Only you can access this data; the developer cannot.</p>
+
+      <h2>4. Microphone and voice input</h2>
+      <p>The App uses the microphone to dictate notes. Speech recognition runs <strong>entirely on-device</strong>. Audio recordings and transcripts are never sent to the developer's servers or to third parties. An offline speech model may be downloaded once to enable recognition.</p>
+
+      <h2>5. Sharing with third parties</h2>
+      <p>We do <strong>not</strong> share your data with third parties. iCloud sync is handled by Apple's infrastructure under your own account and is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
+
+      <h2>6. Analytics and tracking</h2>
+      <p>The App does <strong>not</strong> use advertising identifiers, third-party analytics SDKs, or cross-app tracking.</p>
+
+      <h2>7. Retention and deletion</h2>
+      <p>Data is retained until you delete it. You can delete individual records or remove the App entirely, which deletes local data. iCloud data is managed through your Apple account settings.</p>
+
+      <h2>8. Security</h2>
+      <p>The App uses device data protection and may require authentication (Face ID / Touch ID) to access. We recommend enabling a passcode and biometrics on your device.</p>
+
+      <h2>9. Children</h2>
+      <p>The App is intended for professionals and is not directed to children under 16 as users.</p>
+
+      <h2>10. Changes</h2>
+      <p>We may update this policy. The current version is always available at this address with the update date shown.</p>
+
+      <h2>11. Contact</h2>
+      <p>For privacy questions: <a href="mailto:lobashkinp@gmail.com">lobashkinp@gmail.com</a></p>
+    </section>
+
+    <footer>© 2026 PsyCRM. Все права защищены. / All rights reserved.</footer>
+  </div>
+
+  <script>
+    function setLang(l) {
+      document.getElementById('ru').classList.toggle('active', l === 'ru');
+      document.getElementById('en').classList.toggle('active', l === 'en');
+      document.getElementById('btn-ru').classList.toggle('active', l === 'ru');
+      document.getElementById('btn-en').classList.toggle('active', l === 'en');
+      document.documentElement.lang = l;
+    }
+  </script>
+</body>
+</html>
